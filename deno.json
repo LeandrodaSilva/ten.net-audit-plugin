@@ -1,14 +1,10 @@
 {
   "name": "@leproj/tennet-audit",
   "version": "0.1.0",
-  "description": "Audit plugin for Ten.net CMS — audit logging with TTL and widget audit trail",
   "license": "MIT",
-  "exports": {
-    ".": "./src/mod.ts"
-  },
+  "exports": "./mod.ts",
   "tasks": {
     "test": "deno test --parallel --allow-all --unstable-raw-imports --unstable-kv",
-    "coverage": "deno test --no-check --coverage=coverage --allow-all --unstable-raw-imports --unstable-kv",
     "fmt": "deno fmt",
     "lint": "deno lint --unstable-raw-imports",
     "check": "deno check **/*.ts --unstable-raw-imports"
@@ -16,8 +12,7 @@
   "imports": {
     "@std/assert": "jsr:@std/assert@^1.0.14",
     "@std/testing": "jsr:@std/testing@^1.0.15",
-    "@leproj/tennet": "jsr:@leproj/tennet@^0.10.0",
-    "@leproj/tennet-cms": "jsr:@leproj/tennet-cms@^0.1.0"
+    "@leproj/tennet": "jsr:@leproj/tennet@^0.10.0"
   },
   "exclude": [".git", "node_modules", "coverage"]
 }
